@@ -7,6 +7,13 @@ def get_batch_info():
         "start_date": "2026-12-08"
     }
 
+def get_summary():
+      return {
+        "project": "UST Trainee Project",
+        "sprint": "Sprint 1",
+        "status": "In Progress"
+    }
+    
 
 def main():
     print("Welcome to UST Trainee Project!")
