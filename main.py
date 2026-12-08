@@ -1,5 +1,4 @@
-
-"""UST Trainee Project - Sprint 1."""
+"""UST Trainee Project -- production-ready CLI."""
 
 
 def get_batch_info():
