@@ -12,6 +12,8 @@ def get_batch_info():
 
 def main():
     print("Welcome to UST Trainee Project!")
+    
+    print(get_batch_info())
 
 
 if __name__ == "__main__":
