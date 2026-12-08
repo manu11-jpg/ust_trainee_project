@@ -1,0 +1,2 @@
+- Learn Git branching and merging.
+- Practice Python object-oriented programming.
