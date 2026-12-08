@@ -1,1 +1,3 @@
-Git status practice
+- Learned how to initialize a Git repository.
+- Learned how to stage and commit files.
+- Learned how to check changes using git status.
